@@ -14,6 +14,34 @@ DesignPilot AI is a browser-powered development tool that helps developers and d
 - PDF reports and command-line JSON audit exports
 - Responsive dark glassmorphism dashboard
 
+## Product demo
+
+[Watch the 22-second 720p demo walkthrough (MP4)](media/DesignPilot-Demo.mp4)
+
+### Dashboard
+
+![DesignPilot AI desktop dashboard](media/01-dashboard.png)
+
+### Before and after — responsive checks
+
+| Device | Horizontal overflow before | After |
+| --- | ---: | ---: |
+| Mobile (390px) | 510px | 0px |
+| Tablet (768px) | 132px | 0px |
+| Desktop (1440px) | 0px | 0px |
+
+The bundled test fixture also demonstrates the improvement from one unlabeled input to zero.
+
+![Mobile before and after comparison](media/02-mobile-comparison.png)
+
+[Tablet comparison](media/03-tablet-comparison.png) · [Desktop comparison](media/04-desktop-comparison.png)
+
+### Lighthouse mobile audit — earlier local test
+
+![Actual Lighthouse test results from the developer's local machine](media/05-lighthouse-previous-test.webp)
+
+The responsive screenshots were captured from the v1.0 interface using the project's Playwright layout checks on its local test fixture. The recording environment did not have the full Lighthouse and PDF dependencies, so the Lighthouse screenshot above is from an earlier successful local test. The demo is a silent, captioned walkthrough of these actual screenshots, not a continuous live recording. Scores are specific to the tested pages and conditions.
+
 ## Technology stack
 
 JavaScript · HTML · CSS · Node.js · Express · Playwright · Google Lighthouse · jsPDF
@@ -24,7 +52,7 @@ The local command-line audit was successfully tested against example.com, produc
 
 ## Availability
 
-This repository is a portfolio showcase. The application source code is maintained privately. Product listing details and demo screenshots will be added when available.
+This repository is a portfolio showcase. The application source code is maintained privately. Product listing details will be added when available.
 
 ## Developer
 
